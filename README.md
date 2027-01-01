@@ -90,6 +90,8 @@ Ateş Kayra Bolat entwickelt Zeilenkompass als nichtkommerzielles Projekt. Die n
 
 > **Dieses Projekt verfolgt keinerlei kommerzielle Ziele.** Ich habe Zeilenkompass entwickelt, um maschinelles Lernen praktisch zu erproben und meine Arbeit mit anderen zu teilen. Ich beabsichtige damit keine Einnahmen. Die Anwendung enthält weder Werbung noch Abonnements oder kostenpflichtige Funktionen. Für die einzelnen Bestandteile gelten die unten genannten Lizenzen.
 
+![Zeilenkompass für macOS mit deutscher Oberfläche und neun Themenwerten zu einer politischen Schlagzeile](docs/preview-de.png)
+
 ### Was verrät eine Schlagzeile?
 
 Wenn ein Softwareunternehmen einen Rekordgewinn meldet, passt die Nachricht sowohl ins Wirtschaftsressort als auch zur Technik. Zeilenkompass zeigt die Werte aller Ressorts. So lässt sich erkennen, welche Alternative knapp hinter dem ersten Vorschlag liegt. Mich interessiert, was ein Modell aus redaktionellen Entscheidungen lernen kann und wann eine Person die Zuordnung prüfen sollte.
@@ -166,6 +168,8 @@ Ateş Kayra Bolat, Zeilenkompass’ı ticari amaç taşımayan bir proje olarak 
 
 > **Bu proje hiçbir ticari amaç taşımamaktadır.** Zeilenkompass’ı makine öğrenmesini uygulamalı olarak öğrenmek, farklı yaklaşımları denemek ve çalışmalarımı paylaşmak için geliştirdim. Projeden gelir elde etmeyi amaçlamıyorum. Uygulamada reklam, abonelik veya ücretli özellik yoktur. Her bileşenin lisans koşulları aşağıda belirtilmiştir.
 
+![Zeilenkompass macOS Türkçe arayüzünde siyaset başlığı ve dokuz kategoriye ait puanlar](docs/light.png)
+
 ### Bir başlık ne kadar bilgi verir?
 
 Bir yazılım şirketinin rekor kâr açıkladığını düşün. Bu haber ekonomi sayfasında mı yer almalı, teknoloji sayfasında mı? Zeilenkompass her kategorinin puanını gösterir. Böylece ilk iki seçeneğin birbirine ne kadar yakın olduğunu görebilirsin. Bu projede bir modelin gazetenin yayın tercihlerini nasıl öğrendiğini ve hangi başlıkların insan değerlendirmesi gerektirdiğini araştırdım.
@@ -181,7 +185,7 @@ open Zeilenkompass.app
 
 Uygulama yerel olarak imzalanmıştır. Apple noter onayı yoktur. İndirilen kopyanın açılması engellenirse kaynak kodunu inceleyip kendi Mac’inde derleyebilirsin.
 
-Kenar çubuğundan örnek seç. **⌘O** bir UTF-8 metin dosyasının ilk dolu satırını açar. **⌘Return** sınıflandırır. **⌘N** düzenleyiciyi temizler. Son on iki başlık oturum belleğinde tutulur ve çöp kutusu simgesiyle silinebilir. Dil ve tema tercihleri kaydedilir. [Açık tema](docs/light.png)
+Kenar çubuğundan örnek seç. **⌘O** bir UTF-8 metin dosyasının ilk dolu satırını açar. **⌘Return** sınıflandırır. **⌘N** düzenleyiciyi temizler. Son on iki başlık oturum belleğinde tutulur ve çöp kutusu simgesiyle silinebilir. Dil ve tema tercihleri kaydedilir.
 
 ### Hangi modeli seçmelisin?
 

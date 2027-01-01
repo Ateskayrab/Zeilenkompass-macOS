@@ -10,6 +10,8 @@ Ateş Kayra Bolat entwickelt Zeilenkompass als nichtkommerzielles Projekt. Die n
 
 > **Dieses Projekt verfolgt keinerlei kommerzielle Ziele.** Ich habe Zeilenkompass entwickelt, um maschinelles Lernen praktisch zu erproben und meine Arbeit mit anderen zu teilen. Ich beabsichtige damit keine Einnahmen. Die Anwendung enthält weder Werbung noch Abonnements oder kostenpflichtige Funktionen. Für die einzelnen Bestandteile gelten die unten genannten Lizenzen.
 
+![Zeilenkompass für macOS mit deutscher Oberfläche und neun Themenwerten zu einer politischen Schlagzeile](preview-de.png)
+
 ### Was verrät eine Schlagzeile?
 
 Wenn ein Softwareunternehmen einen Rekordgewinn meldet, passt die Nachricht sowohl ins Wirtschaftsressort als auch zur Technik. Zeilenkompass zeigt die Werte aller Ressorts. So lässt sich erkennen, welche Alternative knapp hinter dem ersten Vorschlag liegt. Mich interessiert, was ein Modell aus redaktionellen Entscheidungen lernen kann und wann eine Person die Zuordnung prüfen sollte.
