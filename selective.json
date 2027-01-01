@@ -1,0 +1,37 @@
+{
+  "threshold": 0.777,
+  "cv_target": 0.98,
+  "folds": 5,
+  "cv": {
+    "total": 3430,
+    "accepted": 2000,
+    "rejected": 1430,
+    "correct": 1960,
+    "errors": 40,
+    "coverage": 0.5830903790087464,
+    "accuracy": 0.98
+  },
+  "test": {
+    "total": 858,
+    "accepted": 550,
+    "rejected": 308,
+    "correct": 536,
+    "errors": 14,
+    "coverage": 0.6410256410256411,
+    "accuracy": 0.9745454545454545
+  },
+  "full_test": {
+    "total": 858,
+    "accepted": 858,
+    "rejected": 0,
+    "correct": 762,
+    "errors": 96,
+    "coverage": 1.0,
+    "accuracy": 0.8881118881118881
+  },
+  "labels": [
+    "Ekonomi",
+    "Spor",
+    "Teknoloji"
+  ]
+}

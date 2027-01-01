@@ -1,0 +1,19 @@
+name: macOS checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test classifier
+        run: node --test Resources/test.js
+      - name: Build and verify signed app
+        run: bash build.sh
+      - run: bash Tests/run.sh
+      - name: Check packaged classifier
+        run: ./Zeilenkompass.app/Contents/MacOS/Zeilenkompass --smoke-test
